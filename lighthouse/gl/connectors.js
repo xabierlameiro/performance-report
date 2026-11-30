@@ -276,10 +276,10 @@ const config = {
             "children": [
               {
                 "text": {
-                  "name": "documentar-os-meus-compoñentes-de-react"
+                  "name": "documentar-os-meus-compo%C3%B1entes-de-react"
                 },
                 "link": {
-                  "href": "../gl/gl-blog-react-documentar-os-meus-compoñentes-de-react.html"
+                  "href": "../gl/gl-blog-react-documentar-os-meus-compo%C3%B1entes-de-react.html"
                 },
                 "drawLineThrough": true,
                 "collapsable": true,
