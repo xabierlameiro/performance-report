@@ -237,10 +237,32 @@ const config = {
               },
               {
                 "text": {
+                  "name": "fuga-de-memoria-nextjs-16-3-0-bisect"
+                },
+                "link": {
+                  "href": "../gl/gl-blog-nextjs-fuga-de-memoria-nextjs-16-3-0-bisect.html"
+                },
+                "drawLineThrough": true,
+                "collapsable": true,
+                "stackChildren": true
+              },
+              {
+                "text": {
                   "name": "fuga-de-memoria-nextjs-en-producion"
                 },
                 "link": {
                   "href": "../gl/gl-blog-nextjs-fuga-de-memoria-nextjs-en-producion.html"
+                },
+                "drawLineThrough": true,
+                "collapsable": true,
+                "stackChildren": true
+              },
+              {
+                "text": {
+                  "name": "fuga-de-memoria-nextjs-github-action"
+                },
+                "link": {
+                  "href": "../gl/gl-blog-nextjs-fuga-de-memoria-nextjs-github-action.html"
                 },
                 "drawLineThrough": true,
                 "collapsable": true,

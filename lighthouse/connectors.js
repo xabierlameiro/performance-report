@@ -248,10 +248,32 @@ const config = {
               },
               {
                 "text": {
+                  "name": "nextjs-16-3-0-use-cache-leak-bisect"
+                },
+                "link": {
+                  "href": "../blog-nextjs-nextjs-16-3-0-use-cache-leak-bisect.html"
+                },
+                "drawLineThrough": true,
+                "collapsable": true,
+                "stackChildren": true
+              },
+              {
+                "text": {
                   "name": "nextjs-memory-leak-in-production"
                 },
                 "link": {
                   "href": "../blog-nextjs-nextjs-memory-leak-in-production.html"
+                },
+                "drawLineThrough": true,
+                "collapsable": true,
+                "stackChildren": true
+              },
+              {
+                "text": {
+                  "name": "nextjs-memory-leak-github-action"
+                },
+                "link": {
+                  "href": "../blog-nextjs-nextjs-memory-leak-github-action.html"
                 },
                 "drawLineThrough": true,
                 "collapsable": true,
