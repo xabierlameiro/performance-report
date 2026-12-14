@@ -270,6 +270,17 @@ const config = {
               },
               {
                 "text": {
+                  "name": "nextjs-codigo-salida-137-oomkilled"
+                },
+                "link": {
+                  "href": "../es/es-blog-nextjs-nextjs-codigo-salida-137-oomkilled.html"
+                },
+                "drawLineThrough": true,
+                "collapsable": true,
+                "stackChildren": true
+              },
+              {
+                "text": {
                   "name": "como-traducir-las-urls"
                 },
                 "link": {

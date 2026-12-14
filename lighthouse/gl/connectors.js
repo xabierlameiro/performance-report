@@ -270,6 +270,17 @@ const config = {
               },
               {
                 "text": {
+                  "name": "nextjs-codigo-saida-137-oomkilled"
+                },
+                "link": {
+                  "href": "../gl/gl-blog-nextjs-nextjs-codigo-saida-137-oomkilled.html"
+                },
+                "drawLineThrough": true,
+                "collapsable": true,
+                "stackChildren": true
+              },
+              {
+                "text": {
                   "name": "como-traducir-as-urls"
                 },
                 "link": {

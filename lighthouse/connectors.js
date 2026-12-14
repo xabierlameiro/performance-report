@@ -281,6 +281,17 @@ const config = {
               },
               {
                 "text": {
+                  "name": "nextjs-oomkilled-exit-137"
+                },
+                "link": {
+                  "href": "../blog-nextjs-nextjs-oomkilled-exit-137.html"
+                },
+                "drawLineThrough": true,
+                "collapsable": true,
+                "stackChildren": true
+              },
+              {
+                "text": {
                   "name": "quadratic-mdx-loader-vercel-504"
                 },
                 "link": {
